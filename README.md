@@ -1,6 +1,6 @@
 # 🎁 Projeto: Amigo Secreto Web
 
-Uma aplicação web funcional para realizar sorteios do **CHALLENGE DO AMIGO SECRETO** com praticidade!
+Desafio Alura com a Oracle **CHALLENGE DO AMIGO SECRETO!**
 
 ---
 
@@ -16,6 +16,6 @@ Uma aplicação web funcional para realizar sorteios do **CHALLENGE DO AMIGO SEC
 
 ## 🚀 Tecnologias utilizadas
 
-- HTML5
-- CSS3 (estilização moderna e responsiva)
-- JavaScript (puro, sem frameworks)
+- HTML
+- CSS
+- JavaScript
