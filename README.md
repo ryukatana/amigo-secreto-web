@@ -14,12 +14,6 @@ Uma aplicação web funcional para realizar sorteios do **CHALLENGE DO AMIGO SEC
 
 ---
 
-## 🖼️ Preview
-
-![preview](https://user-images.githubusercontent.com/your-github-user-id/your-image.png)
-
----
-
 ## 🚀 Tecnologias utilizadas
 
 - HTML5
